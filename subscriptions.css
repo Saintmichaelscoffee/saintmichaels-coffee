@@ -18,3 +18,9 @@
 .subscription-one-time-options button{font:inherit;color:#e0ebfa;background:transparent;border:1px solid #789cc9;border-radius:6px;min-height:44px;padding:8px 12px;cursor:pointer}
 .subscription-one-time-options button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:400px){#subscription-selection label.subscription-choice{flex-basis:calc(33.333% - 7px)}.subscription-choice span{padding:12px 5px}}
+
+#subscription-selection .subscription-choice-group[hidden]{display:none}
+#subscription-selection .delivery-options label.subscription-choice{flex:0 1 170px}
+#subscription-selection .delivery-options .subscription-choice span{min-height:48px;display:grid;place-items:center;box-sizing:border-box}
+#subscription-selection .subscription-one-time-options{border-top:1px solid #789cc9;padding-top:18px}
+@media(max-width:400px){#subscription-selection .delivery-options label.subscription-choice{flex:1 1 calc(50% - 5px)}}
