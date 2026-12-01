@@ -5,8 +5,6 @@
 .preview-roasts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:840px;margin:0 auto}
 .preview-roast{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #c3ccd7;border-radius:8px;overflow:hidden}
 /* Frame the approved renders without changing the bag artwork. */
-.preview-roast-stage{position:relative;isolation:isolate;display:grid;place-items:center;aspect-ratio:1;padding:clamp(8px,2.4vw,20px);background:radial-gradient(ellipse at 32% 12%,#3c587a,#172e4c 54%,#0c192b 100%);box-shadow:inset 0 1px 1px #a1beda40,inset 0 -12px 24px #050b1466}
-.preview-roast-stage img{position:absolute;inset:0;margin:auto;display:block;width:calc(100% - 2 * clamp(8px,2.4vw,20px));max-width:calc(100% - 2 * clamp(8px,2.4vw,20px));height:calc(100% - 2 * clamp(8px,2.4vw,20px));max-height:calc(100% - 2 * clamp(8px,2.4vw,20px));aspect-ratio:1;object-fit:contain;object-position:center;border-radius:5px;filter:drop-shadow(0 5px 5px #02081285) drop-shadow(0 10px 16px #02071045)}
 .preview-roast{box-shadow:0 8px 22px -18px #1834549e}
 .preview-copy{display:flex;flex:1;flex-direction:column;align-items:stretch;gap:5px;padding:12px}
 #view-home .preview-copy h3{font-size:clamp(1.17rem,4.8vw,2rem);letter-spacing:.01em;color:#191b1f;margin:0;text-wrap:initial}
@@ -23,7 +21,6 @@
 #view-home .preview-summary{padding:0 0 16px}
 #view-home .preview-summary .preview-strip{margin-top:0}
 #view-home .preview-pods{padding:16px 0}
-@media(min-width:720px){.preview-roast-stage{aspect-ratio:1.27}.preview-roast-stage img{width:auto}}
 @media(max-width:450px){#view-home .preview-coffee .wrap,#view-home .preview-summary .wrap{padding-inline:14px}.preview-roasts{gap:8px}.preview-copy{padding:8px}#view-home .preview-copy p{font-size:.91rem}#view-home .preview-copy .btn{font-size:.76rem;letter-spacing:.045em}}
 
 /* Use dark brand blue on paper; zero out inherited gradient/clipped text. */
@@ -120,3 +117,19 @@
 #view-home>.founder-edit{background:#eef0f3!important;color:#10386d!important;border-color:#cdd6e2}
 #view-home>.founder-edit :is(h2,h2 *,p,.eyebrow){color:#10386d!important;-webkit-text-fill-color:#10386d!important;text-shadow:none!important;background-image:none!important}
 #view-home>.founder-edit a.btn:not(.solid){background:#0047c4;color:#fff!important;-webkit-text-fill-color:#fff;border-color:#0047c4}
+
+/* One card per roast; keep both formats visible on even the narrowest phones. */
+#view-home .home-format-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 12px}
+#view-home .home-format{display:flex;flex-direction:column;min-width:0;margin:0;border:1px solid #c3ccd7;border-radius:6px;overflow:hidden}
+#view-home .home-format figcaption{background:#eef0f3;color:#10386d;-webkit-text-fill-color:#10386d;text-align:center;font-weight:800;font-size:.87rem;padding:5px 3px;line-height:1.2}
+#view-home .home-bag-turn{position:relative;display:block;margin:0;padding:0;width:100%;aspect-ratio:1;border:0;border-radius:0;background:radial-gradient(ellipse at 40% 22%,#3c587a,#172e4c 61%,#0c192b);cursor:pointer;perspective:850px}
+#view-home .home-bag-turn:focus-visible{outline:3px solid #a8c9ff;outline-offset:-4px}
+#view-home .home-bag-spin,#view-home .home-bag-spin>span{position:absolute;inset:0;display:block}
+#view-home .home-bag-spin{transition:transform 700ms cubic-bezier(.22,.67,.22,1);transform-style:preserve-3d}
+#view-home .home-bag-spin>span{backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:4px 5px 18px}
+#view-home .home-bag-back,#view-home .home-bag-turn.is-back .home-bag-spin{transform:rotateY(180deg)}
+#view-home .home-bag-spin img{display:block;width:100%;height:100%;max-height:none;object-fit:contain;filter:drop-shadow(0 5px 5px #02081285)}
+#view-home .home-bag-hint{position:absolute;inset:auto 0 4px;color:#e5edf9;-webkit-text-fill-color:#e5edf9;font-size:.67rem;text-align:center;line-height:1}
+#view-home .home-roast-action{flex:none}
+@media(max-width:700px){#view-home .preview-roasts{grid-template-columns:minmax(0,1fr);gap:12px;max-width:430px}}
+@media(prefers-reduced-motion:reduce){#view-home .home-bag-spin{transition:none}}
