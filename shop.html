@@ -36,6 +36,7 @@
 <script defer src="/coffee-app.js"></script>
 <style>.preorder-price{margin:18px 0;line-height:1.6}.preorder-price strong{font-size:1.55rem}.preorder-price small{font-size:.85rem}</style><style>.purchase-options{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:28px 0}.purchase-options article{border-top:2px solid #0047c4;padding-top:18px}@media(max-width:700px){.purchase-options{grid-template-columns:1fr}}</style><link rel="stylesheet" href="conversion-cinema.css"/><style>.purchase-disclosure{margin-top:28px;padding-top:18px;border-top:1px solid #7593b555;font-size:.9rem;line-height:1.6}.purchase-disclosure p{font-size:.9rem!important;line-height:1.6!important;margin:8px 0!important}.subscriptions .purchase-disclosure{color:#c9d9ed}</style><link rel="stylesheet" href="/shop-v2-shop.css"><script defer src="/shop-v2-cart.js"></script><script defer src="/shop-v2-shop.js"></script>
 <style id="shop-pods-layout">
+#answer-the-call,#stand-watch,#subscriptions{scroll-margin-top:104px}
 #view-shop #morning-fuel { padding: 24px 0; }
 #morning-fuel .pod-showcase { box-sizing: border-box; width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 #view-shop .morning-fuel-section .pod-showcase .morning-fuel-frame {
@@ -76,15 +77,15 @@
 <main id="view-shop">
 <div class="smc-buy"><section class="intro"><p class="eyebrow">Shop Coffee</p><h1>Good Coffee.<br class="break"> Greater Purpose.</h1><p>Two roasts. Choose ground or whole bean.</p><button id="view-cart" class="cart" type="button">Cart <span id="count">0</span></button></section>
 <aside class="service-callout" aria-label="Service discount"><p><strong>Military, veteran, or first responder?</strong> <a href="/service-discount.html">Apply for your service discount</a></p><small>Discounts don’t stack.</small></aside>
-<section class="roasts" aria-label="Shop by roast">
-<article class="roast">
+<section class="roasts" id="subscriptions" aria-label="Shop by roast and choose a one-time purchase or subscription">
+<article class="roast" id="answer-the-call">
 <div class="roastbar"><h2>Answer the Call</h2><p>$22.99 <span> / 12 oz</span></p></div>
 <div class="description"><p class="certification">Certified Organic &amp; Fair Trade</p><p><strong>Organic Espresso Blend.</strong> Bold and smooth with dark chocolate notes. Brew it in your everyday drip coffee maker or pull it as espresso. No espresso machine needed.</p></div>
 <div class="pair">
 <div class="format"><button class="bag-turn" type="button" aria-label="Show back of Answer the Call Ground bag" data-bag="Answer the Call Ground"><span class="bag-spin"><span class="bag-face front"><img src="/shop-v2-answer-ground.webp" alt="" width="820" height="820"></span><span class="bag-face rear"><img src="/shop-v2-answer-ground-back.webp" alt="" width="820" height="820"></span></span><span class="turn-hint" aria-hidden="true"><span class="turn-arrow">↻</span> View back</span></button><h3>Ground</h3><p>Auto-drip grind<br><span class="save">Subscribe &amp; Save up to 10%</span></p><button data-pick="ag" type="button" aria-label="Select Answer the Call Ground">Select Ground</button></div>
 <div class="format"><button class="bag-turn" type="button" aria-label="Show back of Answer the Call Whole Bean bag" data-bag="Answer the Call Whole Bean"><span class="bag-spin"><span class="bag-face front"><img src="/shop-v2-answer-whole.webp" alt="" width="820" height="820"></span><span class="bag-face rear"><img src="/shop-v2-answer-whole-back.webp" alt="" width="820" height="820"></span></span><span class="turn-hint" aria-hidden="true"><span class="turn-arrow">↻</span> View back</span></button><h3>Whole Bean</h3><p>Grind fresh at home<br><span class="save">Subscribe &amp; Save up to 10%</span></p><button data-pick="aw" type="button" aria-label="Select Answer the Call Whole Bean">Select Whole Bean</button></div>
 </div></article>
-<article class="roast">
+<article class="roast" id="stand-watch">
 <div class="roastbar"><h2>Stand Watch</h2><p>$23.49 <span> / 12 oz</span></p></div>
 <div class="description"><p class="certification">Certified Organic &amp; Fair Trade</p><p><strong>Organic single-origin Peru.</strong> A balanced, high-altitude medium roast with milk chocolate, honey, and caramel notes.</p></div>
 <div class="pair">
