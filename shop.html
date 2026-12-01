@@ -35,6 +35,35 @@
 <meta name="apple-mobile-web-app-title" content="SMC Coffee"/>
 <script defer src="/coffee-app.js"></script>
 <style>.preorder-price{margin:18px 0;line-height:1.6}.preorder-price strong{font-size:1.55rem}.preorder-price small{font-size:.85rem}</style><style>.purchase-options{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:28px 0}.purchase-options article{border-top:2px solid #0047c4;padding-top:18px}@media(max-width:700px){.purchase-options{grid-template-columns:1fr}}</style><link rel="stylesheet" href="conversion-cinema.css"/><style>.purchase-disclosure{margin-top:28px;padding-top:18px;border-top:1px solid #7593b555;font-size:.9rem;line-height:1.6}.purchase-disclosure p{font-size:.9rem!important;line-height:1.6!important;margin:8px 0!important}.subscriptions .purchase-disclosure{color:#c9d9ed}</style><link rel="stylesheet" href="/shop-v2-shop.css"><script defer src="/shop-v2-cart.js"></script><script defer src="/shop-v2-shop.js"></script>
+<style id="shop-pods-layout">
+#view-shop #morning-fuel { padding: 24px 0; }
+#morning-fuel .pod-showcase { box-sizing: border-box; width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+#view-shop .morning-fuel-section .pod-showcase .morning-fuel-frame {
+  display: grid; grid-template-columns: minmax(0,1fr); align-items: start; gap: 12px;
+  width: calc((100% - 22px) / 2); margin: 0 auto; padding: 12px; border-radius: 13px;
+}
+#view-shop .pod-showcase .morning-fuel-copy { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 3px 12px; }
+#view-shop .pod-showcase .morning-fuel-copy h2 { margin: 0; font-size: clamp(1.75rem,4vw,2.15rem); }
+#view-shop .pod-showcase .morning-fuel-status { margin: 0; padding: 4px 8px; font-size: .82rem; }
+#morning-fuel .pod-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin: 0; }
+#morning-fuel .pod-card { min-width: 0; margin: 0; overflow: hidden; border: 1px solid #344460; border-radius: 10px; background: #0d1523; }
+#morning-fuel .pod-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: #101b2a; }
+#morning-fuel .pod-card figcaption { padding: 8px 4px; color: #f2f5fc; font: 700 clamp(1rem,3.8vw,1.35rem)/1.15 "Saira Condensed","Arial Narrow",sans-serif; text-align: center; }
+#view-shop .pod-showcase .morning-fuel-poll { padding-top: 0; color: #f2f5fc; }
+#view-shop .pod-showcase .morning-fuel-poll summary { min-height: 44px; padding: 11px 2px; color: #ecc67b; font-weight: 700; cursor: pointer; }
+#view-shop .pod-showcase .morning-fuel-poll summary:focus-visible { outline: 2px solid #ecc67b; outline-offset: 2px; }
+#view-shop .pod-showcase .morning-fuel-poll-intro { margin: 0 0 10px; font-size: .9rem; }
+#view-shop .pod-showcase .mf-poll-form { padding: 12px; }
+#view-shop .pod-showcase .mf-interest-options { grid-template-columns: minmax(0,1fr); gap: 6px; }
+#view-shop .pod-showcase .mf-choice { min-height: 44px; padding: 8px 10px; }
+#view-shop .pod-showcase .mf-choice:has(input:checked) { padding: 7px 9px; }
+@media(max-width:730px) {
+  #view-shop #morning-fuel { padding: 16px 0; }
+  #morning-fuel .pod-pair { gap: 7px; }
+  #view-shop .morning-fuel-section .pod-showcase .morning-fuel-frame { width: 100%; padding: 8px; }
+}
+</style>
+
 </head>
 <body>
 <header class="bar">
@@ -65,9 +94,16 @@
 </section>
 
 </div>
-<section class="band morning-fuel-section" id="morning-fuel" aria-labelledby="morning-fuel-title"><div class="wrap"><div class="morning-fuel-frame"><figure class="morning-fuel-visual"><img src="answer-the-call-pods-20261019.jpg" width="2400" height="1600" loading="lazy" decoding="async" alt="Answer the Call Espresso coffee pod packaging concept with box and matching pods"/><img src="stand-watch-pods-20261019.jpg" width="2400" height="1600" loading="lazy" decoding="async" alt="Stand Watch Single Origin Organic coffee pod packaging concept with box and matching pods"/><figcaption>Packaging concepts</figcaption></figure><div class="morning-fuel-copy"><span class="eyebrow">Coffee pod concept</span><h2 id="morning-fuel-title">Coffee Pods</h2><p class="morning-fuel-status">In Development <span aria-hidden="true">•</span> Coming Soon</p><p class="morning-fuel-description">Explore our coffee pod concepts in development. These packaging designs are concepts; product details are still being finalized.</p><div class="morning-fuel-actions"></div></div><div class="morning-fuel-poll" aria-labelledby="morning-fuel-poll-title">
-<h3 id="morning-fuel-poll-title">Coffee Pods — Interest Poll</h3>
-<p class="morning-fuel-poll-intro" id="morning-fuel-poll-intro">Choose an answer below. Then, add an optional monthly quantity and select Submit. This is a nonbinding interest poll for a product in development. No account needed.</p>
+<section class="band morning-fuel-section" id="morning-fuel" aria-labelledby="morning-fuel-title">
+<div class="pod-showcase"><div class="morning-fuel-frame">
+<div class="morning-fuel-copy"><h2 id="morning-fuel-title">Coffee Pods</h2><p class="morning-fuel-status">Coming Soon · Packaging Concepts</p></div>
+<div class="pod-pair">
+<figure class="pod-card"><img src="answer-the-call-pods-20261019.jpg" width="2400" height="1600" loading="lazy" decoding="async" alt="Answer the Call Espresso coffee pod packaging concept with box and matching pods"/><figcaption>Answer the Call</figcaption></figure>
+<figure class="pod-card"><img src="stand-watch-pods-20261019.jpg" width="2400" height="1600" loading="lazy" decoding="async" alt="Stand Watch Single Origin Organic coffee pod packaging concept with box and matching pods"/><figcaption>Stand Watch</figcaption></figure>
+</div>
+<details class="morning-fuel-poll">
+<summary id="morning-fuel-poll-title">Vote in the pod interest poll</summary>
+<p class="morning-fuel-poll-intro" id="morning-fuel-poll-intro">Tell us if you’d buy a 12-pack. No account needed.</p>
 <form class="mf-poll-form" data-morning-fuel-poll action="/api/pod-interest" method="post" autocomplete="off" aria-describedby="morning-fuel-poll-intro">
 <fieldset class="mf-interest" data-poll-answers>
 <legend>Would you buy Saint Michaels Coffee pods?</legend>
@@ -95,7 +131,7 @@
 <div class="mf-footer"><p>Your response is an expression of interest, not an order or reservation.</p><button class="mf-reset" data-poll-reset type="reset">Clear answers</button></div>
 <noscript><p class="morning-fuel-poll-fallback">To submit without JavaScript, <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbmsVpr7Ay3b3QZY2HuZ52gTObWBCHyE0-JgJrPtdbC28-kg/viewform" target="_blank" rel="noopener" aria-label="Open the coffee pod interest poll in a new tab">open the poll</a>.</p></noscript>
 <p class="mf-unavailable" data-poll-unavailable hidden>The inline poll is unavailable in this browser. <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbmsVpr7Ay3b3QZY2HuZ52gTObWBCHyE0-JgJrPtdbC28-kg/viewform" target="_blank" rel="noopener">Open the poll in a new tab</a>.</p>
-</form></div></div></div></section>
+</form></details></div></div></section>
 <section class="band paper" style="padding-top:0"><div class="wrap">
 <h2 class="center">Frequently Asked</h2>
 <div class="purchase-disclosure"><p>Automatic discounts do not stack. Review your eligible discount and final price at Shopify checkout.</p></div><div class="faqs">
