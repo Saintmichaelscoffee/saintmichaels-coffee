@@ -65,6 +65,14 @@
 }
 </style>
 
+<style id="shop-duo-layout">
+#view-shop .duo-callout { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px 16px; margin: 0 0 14px; padding: 10px 14px; color: #e3eaf7; background: #101d32; border: 1px solid #34486a; border-radius: 10px; text-align: center; }
+#view-shop .duo-callout p { margin: 0; font-size: .95rem; }
+#view-shop .duo-callout strong { color: #f2f5fc; }
+#view-shop .duo-link { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; color: #f2f5fc; background: #193b6b; border: 1px solid #769bcf; border-radius: 8px; font-weight: 700; line-height: 1.2; text-decoration: none; }
+#view-shop .duo-link:hover { background: #24518b; }
+#view-shop .duo-link:focus-visible { outline: 3px solid #f2f5fc; outline-offset: 3px; }
+</style>
 </head>
 <body>
 <header class="bar">
@@ -76,6 +84,10 @@
 </header>
 <main id="view-shop">
 <div class="smc-buy"><section class="intro"><p class="eyebrow">Shop Coffee</p><h1>Good Coffee.<br class="break"> Greater Purpose.</h1><p>Two roasts. Choose ground or whole bean.</p><button id="view-cart" class="cart" type="button">Cart <span id="count">0</span></button></section>
+<aside class="duo-callout" aria-label="Coffee Duo">
+<p><strong>Both roasts. One bundle.</strong> Answer the Call and Stand Watch, two 12 oz bags of ground coffee.</p>
+<a class="duo-link" href="https://g1gzkr-fe.myshopify.com/products/coffee-duo-answer-the-call-stand-watch">Shop the Coffee Duo</a>
+</aside>
 <aside class="service-callout" aria-label="Service discount"><p><strong>Military, veteran, or first responder?</strong> <a href="/service-discount.html">Apply for your service discount</a></p><small>Discounts don’t stack.</small></aside>
 <section class="roasts" id="subscriptions" aria-label="Shop by roast and choose a one-time purchase or subscription">
 <article class="roast" id="answer-the-call">
