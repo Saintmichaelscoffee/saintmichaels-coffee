@@ -1,10 +1,10 @@
 'use strict';
 const {price,handles,host,campaignAttrs}=window.SMCShopCart;
 const items = {
- ag:{name:'Answer the Call',format:'Ground',image:'/shop-v2-answer-ground.webp',cents:2299},
- aw:{name:'Answer the Call',format:'Whole Bean',image:'/shop-v2-answer-whole.webp',cents:2299,back:true},
- sg:{name:'Stand Watch',format:'Ground',image:'/shop-v2-stand-ground.webp',cents:2349},
- sw:{name:'Stand Watch',format:'Whole Bean',image:'/shop-v2-stand-whole.webp',cents:2349,back:true}
+ ag:{name:'Answer the Call',format:'Ground',image:'/shop-v2-answer-ground.webp',cents:1999},
+ aw:{name:'Answer the Call',format:'Whole Bean',image:'/shop-v2-answer-whole.webp',cents:1999,back:true},
+ sg:{name:'Stand Watch',format:'Ground',image:'/shop-v2-stand-ground.webp',cents:2049},
+ sw:{name:'Stand Watch',format:'Whole Bean',image:'/shop-v2-stand-whole.webp',cents:2049,back:true}
 };
 const counts=[1,2,3,5], savings=n=>n===1?5:10;
 const usd = x => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(x/100);
