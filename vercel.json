@@ -9,7 +9,7 @@
         },
         {
           "key": "Content-Security-Policy-Report-Only",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.klaviyo.com https://*.klaviyo.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://*.klaviyo.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://partners.saintmichaelscoffee.com https://*.myshopify.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://*.klaviyo.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.klaviyo.com https://*.klaviyo.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://*.klaviyo.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://partners.saintmichaelscoffee.com https://*.myshopify.com https://www.facebook.com https://connect.facebook.net; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://*.klaviyo.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
         },
         {
           "key": "X-Frame-Options",

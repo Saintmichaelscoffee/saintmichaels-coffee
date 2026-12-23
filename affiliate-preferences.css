@@ -5,3 +5,5 @@
 
 .referral-status{margin-top:1.25rem}.referral-actions{padding-bottom:.25rem}
 
+
+.smc-meta-notice{position:fixed;bottom:0;left:0;right:0;z-index:50;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px 16px;background:#071527;color:#f6f1e8;border-top:1px solid #6685a0;font:inherit;box-shadow:0 -4px 18px #0005}.smc-meta-notice[hidden]{display:none}.smc-meta-notice a,.referral-dialog a{color:#b8d7f7;text-decoration:underline}.smc-meta-notice button{font:inherit;min-height:44px;margin:0 4px;padding:6px 16px;color:#071527;background:#f6f1e8;border:1px solid #f6f1e8;cursor:pointer}.smc-meta-notice button:focus-visible{outline:3px solid #9dcfff;outline-offset:3px}

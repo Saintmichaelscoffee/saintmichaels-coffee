@@ -28,6 +28,7 @@ d.addEventListener('click',e=>{if(e.target===d)close();});
 document.querySelector('#close').onclick=close;
 function pick(k){
  if(busy)return;
+ window.SMCMeta?.view(k);
  const p=items[k];let q=1, n=1, subscription=false, biweekly=false;
  open(`<h2 id="panel-title" tabindex="-1">Choose your coffee</h2><div class="pick"><img src="${p.image}" alt=""><div><strong>${p.name} · ${p.format}</strong><p class="subtle">12 oz · ${usd(p.cents)} per bag</p></div></div>
  <fieldset class="purchase"><legend>Purchase option</legend><label class="choice"><input type="radio" name="purchase" value="once" checked><strong>Buy once</strong></label><label class="choice"><input type="radio" name="purchase" value="sub"><strong>Subscribe &amp; Save <span class="save">up to 10%</span></strong></label></fieldset>
@@ -54,7 +55,7 @@ function pick(k){
   if(subscription){for(const i of counts){delete next[k+':'+i];delete next[k+':'+i+':b'];}next[k+':'+n+(biweekly?':b':'')]=n;}
   else {const available=99-(next[k]||0);if(q>available){showError('Your cart can hold up to 99 one-time bags of this coffee.');return;}next[k]=(next[k]||0)+q;}
   busy=true;add.disabled=true;add.textContent='Checking with Shopify…';
-  try{confirmed=await quote(next);cart=next;update();if(d.open)showCart('Added to your cart');}
+  try{confirmed=await quote(next);const increase=subscription?Math.max(0,n-Object.keys(cart).filter(id=>itemKey(id)===k&&planSize(id)).reduce((sum,id)=>sum+cart[id],0)):q;cart=next;update();if(increase)window.SMCMeta?.add(k,increase);if(d.open)showCart('Added to your cart');}
   catch{if(d.open&&panel.contains(add))showError('Could not add this bag right now. Please try again.',k);}
   finally{busy=false;add.disabled=false;setPrice();}
 
@@ -83,7 +84,7 @@ function showCart(title='Your cart'){
  const checkout=panel.querySelector('#checkout');
  if(checkout){checkout.disabled=!confirmed;checkout.onclick=async()=>{
   if(busy)return;busy=true;checkout.disabled=true;
-  try{const latest=await quote(cart);if(d.open&&panel.contains(checkout)&&latest.checkoutUrl)location.assign(latest.checkoutUrl);}
+  try{const latest=await quote(cart);if(d.open&&panel.contains(checkout)&&latest.checkoutUrl)location.assign(window.SMCMeta?.checkoutURL(latest.checkoutUrl)||latest.checkoutUrl);}
   catch{if(d.open&&panel.contains(checkout))showError('Could not open checkout. Your selections are still here. Please try again.');}
   finally{busy=false;checkout.disabled=false;}
  };}
