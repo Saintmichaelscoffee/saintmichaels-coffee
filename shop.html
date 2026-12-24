@@ -65,6 +65,36 @@
 }
 </style>
 
+<style id="shop-service-banner">
+#view-shop .smc-buy .service-intro{padding:18px 0 12px;text-align:left}
+#view-shop .service-intro-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:16px;padding:12px 14px;background:linear-gradient(115deg,#182c45,#101a2a);border:1px solid #354c68;border-radius:12px}
+#view-shop .service-intro-copy{min-width:0;padding:5px 8px}
+#view-shop .service-intro-copy .eyebrow{font-size:.85rem;letter-spacing:.06em;color:#a8d4ff;margin:0 0 6px;line-height:1.2}
+#view-shop .service-intro-copy h1{font:700 clamp(2.2rem,4vw,3rem)/.98 var(--title);color:#f2f5fc;margin:0 0 8px;letter-spacing:.01em}
+#view-shop .service-intro-copy .service-tagline{font-size:1rem;line-height:1.4;color:#d7e4f2;margin:0;max-width:37ch}
+#view-shop .service-intro-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;min-width:0;align-items:stretch}
+#view-shop .service-intro-photos figure{margin:0;min-width:0;border:1px solid #354c68;border-radius:5px;overflow:hidden;background:#122137}
+#view-shop .service-intro-photos img{display:block;width:100%;height:clamp(96px,10vw,137px);object-fit:cover;object-position:center 25%;background:#101a2a}
+#view-shop .service-intro-photos .service-emblem img{object-fit:contain;background:#fff;padding:3px}
+#view-shop .service-intro-photos figcaption{text-align:center;font:700 .7rem/1.2 var(--body);text-transform:uppercase;color:#b8d9fa;padding:6px 2px}
+#view-shop .service-intro .service-photo-credit{font-size:.72rem;line-height:1.25;color:#9eabc0;text-align:center;max-width:none;width:100%;margin:6px 0 0}
+#view-shop .service-shop-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:7px}
+#view-shop .service-shop-row p{font-weight:700;color:#b7dbff;margin:0;font-size:.9rem}
+#view-shop .service-shop-row .cart{margin:0;flex:none}
+@media(max-width:730px){
+#view-shop .smc-buy .service-intro{padding:9px 0 8px}
+#view-shop .service-intro-layout{grid-template-columns:minmax(0,1fr);gap:7px;padding:9px}
+#view-shop .service-intro-copy{padding:0 2px}
+#view-shop .service-intro-copy .eyebrow{font-size:.71rem;margin:0 0 4px}
+#view-shop .service-intro-copy h1{font-size:clamp(1.9rem,7.1vw,2.65rem);margin:0 0 4px}
+#view-shop .service-intro-copy .service-tagline{font-size:.82rem;max-width:none}
+#view-shop .service-intro-photos{gap:4px}
+#view-shop .service-intro-photos img{height:clamp(62px,21vw,95px)}
+#view-shop .service-intro-photos figcaption{font-size:.59rem;padding:4px 1px;min-height:2.5em}
+#view-shop .service-intro .service-photo-credit{font-size:.65rem;margin:4px 0 0}
+#view-shop .service-shop-row p{font-size:.76rem;line-height:1.25}
+}
+</style>
 </head>
 <body>
 <header class="bar">
@@ -75,7 +105,15 @@
 </div>
 </header>
 <main id="view-shop">
-<div class="smc-buy"><section class="intro"><p class="eyebrow">Shop Coffee</p><h1>Good Coffee.<br class="break"> Greater Purpose.</h1><p>Two roasts. Choose ground or whole bean.</p><button id="view-cart" class="cart" type="button">Cart <span id="count">0</span></button></section>
+<div class="smc-buy"><section class="intro service-intro" aria-labelledby="service-banner-title">
+<div class="service-intro-layout">
+<div class="service-intro-copy"><p class="eyebrow">Veteran &amp; Law Enforcement Owned</p><h1 id="service-banner-title">Built from service.</h1><p class="service-tagline">Great coffee for those who serve and stand with them.</p></div>
+<div class="service-intro-photos" aria-label="Our personal service history">
+<figure><img src="/shop-service-field.webp" width="640" height="614" alt="Personal archival photograph of military service" decoding="async"><figcaption>Military service</figcaption></figure>
+<figure><img src="/shop-service-deployment.webp" width="540" height="640" alt="Personal archival photograph from a deployment" decoding="async"><figcaption>Veteran</figcaption></figure>
+<figure class="service-emblem"><img src="/shop-service-le.webp" width="640" height="427" alt="Saint Michaels blue-line flag emblem" decoding="async"><figcaption>Law enforcement</figcaption></figure>
+</div></div><p class="service-photo-credit">Personal service photographs. No Department of Defense or government agency endorsement is implied.</p>
+<div class="service-shop-row"><p>Certified Organic &amp; Fair Trade <span aria-hidden="true">•</span> Ground &amp; Whole Bean</p><button id="view-cart" class="cart" type="button">Cart <span id="count">0</span></button></div></section>
 <aside class="service-callout" aria-label="Service discount"><p><strong>Military, veteran, or first responder?</strong> <a href="/service-discount.html">Apply for your service discount</a></p><small>Discounts don’t stack.</small></aside>
 <section class="roasts" id="subscriptions" aria-label="Shop by roast and choose a one-time purchase or subscription">
 <article class="roast" id="answer-the-call">
